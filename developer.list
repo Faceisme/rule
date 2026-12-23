@@ -1,0 +1,74 @@
+# 开发工具、依赖包与模型下载规则集 (macOS / 大数据 / AI)
+
+# Git 托管与 Release / LFS 资源
+DOMAIN-SUFFIX,github.com
+DOMAIN-SUFFIX,github.io
+DOMAIN-SUFFIX,github.dev
+DOMAIN-SUFFIX,githubassets.com
+DOMAIN-SUFFIX,githubusercontent.com
+DOMAIN-SUFFIX,ghcr.io
+DOMAIN-SUFFIX,gitlab.com
+DOMAIN-SUFFIX,gitlab-static.net
+DOMAIN-SUFFIX,bitbucket.org
+DOMAIN-SUFFIX,sourceforge.net
+
+# 容器镜像与 Kubernetes
+DOMAIN-SUFFIX,docker.com
+DOMAIN-SUFFIX,docker.io
+DOMAIN-SUFFIX,dockerstatic.com
+DOMAIN-SUFFIX,gcr.io
+DOMAIN-SUFFIX,pkg.dev
+DOMAIN-SUFFIX,quay.io
+DOMAIN-SUFFIX,k8s.io
+
+# Java / Scala / 大数据与 IDE
+DOMAIN-SUFFIX,maven.org
+DOMAIN-SUFFIX,sonatype.org
+DOMAIN-SUFFIX,gradle.org
+DOMAIN-SUFFIX,jitpack.io
+DOMAIN-SUFFIX,apache.org
+DOMAIN-SUFFIX,clickhouse.com
+DOMAIN-SUFFIX,jetbrains.com
+DOMAIN-SUFFIX,jetbrains.net
+DOMAIN-SUFFIX,jb.gg
+
+# Python / Node / 前端资源
+DOMAIN-SUFFIX,pypi.org
+DOMAIN-SUFFIX,pythonhosted.org
+DOMAIN-SUFFIX,python.org
+DOMAIN-SUFFIX,anaconda.com
+DOMAIN-SUFFIX,conda.io
+DOMAIN-SUFFIX,npmjs.org
+DOMAIN-SUFFIX,npmjs.com
+DOMAIN-SUFFIX,yarnpkg.com
+DOMAIN-SUFFIX,pnpm.io
+DOMAIN-SUFFIX,esm.sh
+DOMAIN-SUFFIX,jsdelivr.net
+DOMAIN-SUFFIX,unpkg.com
+
+# Go / Rust / Ruby / macOS 开发
+DOMAIN-SUFFIX,golang.org
+DOMAIN-SUFFIX,go.dev
+DOMAIN-SUFFIX,crates.io
+DOMAIN-SUFFIX,rust-lang.org
+DOMAIN-SUFFIX,rustup.rs
+DOMAIN-SUFFIX,rubygems.org
+DOMAIN-SUFFIX,cocoapods.org
+DOMAIN-SUFFIX,brew.sh
+DOMAIN-SUFFIX,vscode-cdn.net
+DOMAIN-SUFFIX,visualstudio.com
+DOMAIN-SUFFIX,cursor.sh
+DOMAIN-SUFFIX,cursor.com
+
+# AI 模型权重与框架
+DOMAIN-SUFFIX,huggingface.co
+DOMAIN-SUFFIX,hf.co
+DOMAIN-SUFFIX,civitai.com
+DOMAIN-SUFFIX,ollama.com
+DOMAIN-SUFFIX,ollama.ai
+DOMAIN-SUFFIX,pytorch.org
+DOMAIN-SUFFIX,tensorflow.org
+
+# 常见二进制/权重对象存储
+DOMAIN,storage.googleapis.com
+DOMAIN-SUFFIX,cloudflarestorage.com
